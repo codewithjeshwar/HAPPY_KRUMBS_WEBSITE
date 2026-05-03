@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Happy Krumbs – Premium homemade cakes, brownies, cookies & desserts. Pre-order now. Every krumb tells a happy story." />
+  <meta name="theme-color" content="#5c2d0e" />
+  <title>Happy Krumbs – Every Krumb Tells a Happy Story</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <noscript><style>.js-only{display:none!important}</style></noscript>
+</head>
+<body>
+
+  <!-- ===== HEADER / NAV ===== -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-inner">
+      <a href="#home" class="nav-logo" aria-label="Happy Krumbs Home">
+        <img src="logo.jpeg" alt="Happy Krumbs Logo" width="56" height="56" />
+        <span class="logo-text">Happy Krumbs</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Main navigation">
+        <ul role="list">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#menu" class="nav-link">Menu</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#gallery" class="nav-link">Gallery</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button class="hamburger js-only" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
+        <span class="ham-line"></span>
+        <span class="ham-line"></span>
+        <span class="ham-line"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="home">
+      <div class="hero-bg-shapes" aria-hidden="true">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+      </div>
+      <div class="container hero-content">
+        <div class="hero-text reveal">
+          <span class="hero-badge">🎂 Homemade with Love</span>
+          <h1 class="hero-title">Every Krumb<br/>Tells a<br/><em>Happy Story</em></h1>
+          <p class="hero-subtitle">Artisan cakes, brownies & desserts crafted fresh just for you. Pre-order today!</p>
+          <div class="hero-cta-group">
+            <a href="#menu" class="btn btn-primary">Explore Menu</a>
+            <a href="#contact" class="btn btn-outline">Order Now</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat"><span class="stat-num">500+</span><span class="stat-label">Happy Customers</span></div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat"><span class="stat-num">30+</span><span class="stat-label">Flavours</span></div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat"><span class="stat-num">100%</span><span class="stat-label">Homemade</span></div>
+          </div>
+        </div>
+        <div class="hero-image reveal delay-1">
+          <div class="hero-img-wrapper">
+            <img src="logo.jpeg" alt="Happy Krumbs bakers with fresh cakes and brownies" width="480" height="480" loading="eager" />
+            <div class="hero-badge-float badge-top">🍰 Custom Cakes</div>
+            <div class="hero-badge-float badge-bottom">🍪 Fresh Baked</div>
+          </div>
+        </div>
+      </div>
+      <div class="scroll-indicator js-only" aria-hidden="true"><span></span></div>
+    </section>
+
+    <!-- ===== STATUS BAR ===== -->
+    <div class="status-bar" id="status-bar" role="status" aria-live="polite">
+      <div class="container status-inner">
+        <div class="shop-status" id="shop-status">
+          <span class="status-dot" id="status-dot"></span>
+          <span id="status-text">Checking hours…</span>
+        </div>
+        <div class="status-hours">Mon–Sat: 9 AM – 9 PM &nbsp;|&nbsp; Sun: 10 AM – 6 PM</div>
+        <div class="location-info" id="location-info" aria-live="polite">📍 Detecting location…</div>
+      </div>
+    </div>
+
+    <!-- ===== CATEGORIES ===== -->
+    <section class="categories section-pad" aria-label="Product categories">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">What We Offer</span>
+          <h2>Our Specialties</h2>
+          <p>From celebration cakes to everyday treats — crafted with the finest ingredients</p>
+        </div>
+        <div class="category-grid">
+          <div class="category-card reveal" data-filter="cakes">
+            <div class="cat-icon">🎂</div>
+            <h3>Custom Cakes</h3>
+            <p>Celebration cakes in 6 delicious flavours</p>
+          </div>
+          <div class="category-card reveal delay-1" data-filter="treats">
+            <div class="cat-icon">🍮</div>
+            <h3>Mini Treats</h3>
+            <p>Jar cakes, cake pops & choco lava</p>
+          </div>
+          <div class="category-card reveal delay-2" data-filter="desserts">
+            <div class="cat-icon">🍮</div>
+            <h3>Desserts</h3>
+            <p>Silky pannacotta & tres leches</p>
+          </div>
+          <div class="category-card reveal delay-3" data-filter="cookies">
+            <div class="cat-icon">🍪</div>
+            <h3>Cookies</h3>
+            <p>Coconut cookies & French macarons</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== MENU ===== -->
+    <section class="menu section-pad" id="menu">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Full Menu</span>
+          <h2>Our Menu</h2>
+          <p>Pre-order only · Homemade with love · Custom cakes available</p>
+        </div>
+
+        <!-- Filter Tabs -->
+        <div class="filter-tabs js-only" role="tablist" aria-label="Menu categories">
+          <button class="filter-btn active" data-cat="all" role="tab" aria-selected="true">All</button>
+          <button class="filter-btn" data-cat="cakes" role="tab" aria-selected="false">Cakes</button>
+          <button class="filter-btn" data-cat="special" role="tab" aria-selected="false">Special</button>
+          <button class="filter-btn" data-cat="treats" role="tab" aria-selected="false">Mini Treats</button>
+          <button class="filter-btn" data-cat="desserts" role="tab" aria-selected="false">Desserts</button>
+          <button class="filter-btn" data-cat="cookies" role="tab" aria-selected="false">Cookies</button>
+        </div>
+
+        <!-- Menu grid populated by JS; static fallback below -->
+        <div class="menu-grid" id="menu-grid" role="tabpanel"></div>
+
+        <!-- Static fallback (no-JS) -->
+        <noscript>
+          <div class="menu-grid noscript-menu">
+            <div class="menu-card"><div class="menu-card-body"><h3>Black Forest Cake</h3><p>½ Kg · Classic layers of chocolate &amp; cream</p><span class="price">₹350</span></div></div>
+            <div class="menu-card"><div class="menu-card-body"><h3>Chocolate Delight</h3><p>½ Kg · Rich chocolate sponge</p><span class="price">₹450</span></div></div>
+            <div class="menu-card"><div class="menu-card-body"><h3>Dream Cake</h3><p>Our signature creation</p><span class="price">₹750</span></div></div>
+            <div class="menu-card"><div class="menu-card-body"><h3>Jar Cake</h3><p>Layered dessert in a jar</p><span class="price">₹60</span></div></div>
+            <div class="menu-card"><div class="menu-card-body"><h3>French Macarons</h3><p>6 pcs · Delicate &amp; chewy</p><span class="price">₹70</span></div></div>
+          </div>
+        </noscript>
+
+        <!-- Full menu image -->
+        <div class="menu-image-wrap reveal">
+          <h3 class="menu-img-title">📋 Full Menu Card</h3>
+          <img src="menu_list.jpeg" alt="Happy Krumbs full menu with prices" loading="lazy" class="menu-full-img" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="about section-pad" id="about">
+      <div class="container about-inner">
+        <div class="about-img-col reveal">
+          <div class="about-img-frame">
+            <img src="logo.jpeg" alt="The Happy Krumbs team" loading="lazy" width="400" height="400" />
+          </div>
+          <div class="about-accent-card reveal delay-1">
+            <span class="accent-icon">❤️</span>
+            <p>Made fresh on every order</p>
+          </div>
+        </div>
+        <div class="about-text-col reveal delay-1">
+          <span class="section-tag">Our Story</span>
+          <h2>Baked with Passion,<br/>Delivered with Love</h2>
+          <p>Happy Krumbs was born from a simple dream — to bring homemade happiness to every table. Every recipe is crafted with the finest ingredients, zero preservatives, and a whole lot of heart.</p>
+          <ul class="about-features" aria-label="Our commitments">
+            <li><span class="feat-icon">✅</span> 100% Homemade &amp; Preservative-Free</li>
+            <li><span class="feat-icon">✅</span> Pre-order for freshness guaranteed</li>
+            <li><span class="feat-icon">✅</span> Custom cakes for every occasion</li>
+            <li><span class="feat-icon">✅</span> Made by passionate home bakers</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary">Get in Touch</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== GALLERY ===== -->
+    <section class="gallery section-pad" id="gallery">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Visual Treats</span>
+          <h2>Our Gallery</h2>
+          <p>Scroll our Instagram for the latest creations</p>
+        </div>
+        <div class="gallery-grid">
+          <div class="gallery-item reveal g-span-2"><img src="menu_list.jpeg" alt="Happy Krumbs full menu showcase" loading="lazy" /></div>
+          <div class="gallery-item reveal delay-1"><img src="logo.jpeg" alt="Happy Krumbs bakers" loading="lazy" /></div>
+          <div class="gallery-item reveal delay-2"><img src="logo.jpeg" alt="Fresh baked cakes" loading="lazy" /></div>
+          <div class="gallery-item reveal delay-1"><img src="menu_list.jpeg" alt="Desserts on display" loading="lazy" /></div>
+          <div class="gallery-item reveal delay-2 g-span-2"><img src="logo.jpeg" alt="Custom celebration cakes" loading="lazy" /></div>
+        </div>
+        <div class="instagram-cta reveal">
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-insta" aria-label="Follow Happy Krumbs on Instagram">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+            Follow on Instagram
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TESTIMONIALS ===== -->
+    <section class="testimonials section-pad" aria-label="Customer reviews">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Love Notes</span>
+          <h2>What Our Customers Say</h2>
+        </div>
+        <div class="testimonial-grid">
+          <div class="testimonial-card reveal">
+            <div class="stars" aria-label="5 stars">★★★★★</div>
+            <p class="testimonial-text">"The Dream Cake was absolutely out of this world! Ordered for my anniversary and everyone loved it."</p>
+            <div class="testimonial-author"><span class="author-avatar">P</span><div><strong>Priya S.</strong><span>Chennai</span></div></div>
+          </div>
+          <div class="testimonial-card reveal delay-1">
+            <div class="stars" aria-label="5 stars">★★★★★</div>
+            <p class="testimonial-text">"Best jar cakes I've ever had! Totally fresh, no artificial taste. Will order again for sure."</p>
+            <div class="testimonial-author"><span class="author-avatar">R</span><div><strong>Rahul M.</strong><span>Chennai</span></div></div>
+          </div>
+          <div class="testimonial-card reveal delay-2">
+            <div class="stars" aria-label="5 stars">★★★★★</div>
+            <p class="testimonial-text">"The French Macarons were perfect — crispy outside, chewy inside. Exactly what I was craving!"</p>
+            <div class="testimonial-author"><span class="author-avatar">A</span><div><strong>Ananya K.</strong><span>Chennai</span></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT / ORDER ===== -->
+    <section class="contact section-pad" id="contact">
+      <div class="container contact-inner">
+        <div class="contact-left reveal">
+          <span class="section-tag">Place an Order</span>
+          <h2>Order Your<br/>Dream Treat</h2>
+          <p>Fill out the form and we'll get back to you within a few hours to confirm your order.</p>
+          <div class="contact-details">
+            <a href="tel:+91XXXXXXXXXX" class="contact-item">
+              <span class="contact-icon">📞</span><span>Call Us</span>
+            </a>
+            <a href="https://wa.me/91XXXXXXXXXX?text=Hi%20Happy%20Krumbs!%20I%20want%20to%20place%20an%20order." target="_blank" rel="noopener noreferrer" class="contact-item">
+              <span class="contact-icon">💬</span><span>WhatsApp</span>
+            </a>
+            <div class="contact-item">
+              <span class="contact-icon">📍</span><span>Chennai, Tamil Nadu</span>
+            </div>
+          </div>
+          <!-- Google Maps -->
+          <div class="map-wrap">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d248849.84916296526!2d80.07064979999999!3d13.0482715!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a5265ea4f7d3361%3A0x6e61a70b6863d433!2sChennai%2C%20Tamil%20Nadu!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+              width="100%" height="220" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+              title="Happy Krumbs location map" aria-label="Map showing Chennai, Tamil Nadu"></iframe>
+            <a href="https://maps.google.com/?q=Chennai,Tamil+Nadu" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm map-btn">📍 Get Directions</a>
+          </div>
+        </div>
+
+        <div class="contact-right reveal delay-1">
+          <form class="order-form" id="order-form" novalidate aria-label="Order form">
+            <div class="form-group">
+              <label for="name">Your Name <span aria-hidden="true">*</span></label>
+              <input type="text" id="name" name="name" placeholder="e.g. Priya Sharma" required autocomplete="name" minlength="2" />
+              <span class="form-error" id="name-error" role="alert" aria-live="polite"></span>
+            </div>
+            <div class="form-group">
+              <label for="phone">WhatsApp Number <span aria-hidden="true">*</span></label>
+              <input type="tel" id="phone" name="phone" placeholder="10-digit mobile number" required autocomplete="tel" pattern="[0-9]{10}" />
+              <span class="form-error" id="phone-error" role="alert" aria-live="polite"></span>
+            </div>
+            <div class="form-group">
+              <label for="item">Item to Order <span aria-hidden="true">*</span></label>
+              <select id="item" name="item" required>
+                <option value="">Select an item…</option>
+                <optgroup label="Cakes (½ Kg)">
+                  <option value="Black Forest – ₹350">Black Forest – ₹350</option>
+                  <option value="White Forest – ₹350">White Forest – ₹350</option>
+                  <option value="Chocolate Delight – ₹450">Chocolate Delight – ₹450</option>
+                  <option value="Strawberry – ₹450">Strawberry – ₹450</option>
+                  <option value="Blueberry – ₹450">Blueberry – ₹450</option>
+                  <option value="Mango – ₹450">Mango – ₹450</option>
+                </optgroup>
+                <optgroup label="Special">
+                  <option value="Dream Cake – ₹750">Dream Cake – ₹750</option>
+                </optgroup>
+                <optgroup label="Tres Leches">
+                  <option value="Tres Leches Vanilla – ₹70">Vanilla – ₹70</option>
+                  <option value="Tres Leches Rose Milk – ₹70">Rose Milk – ₹70</option>
+                </optgroup>
+                <optgroup label="Mini Treats">
+                  <option value="Jar Cake – ₹60">Jar Cake – ₹60</option>
+                  <option value="Cake Pops – ₹50">Cake Pops – ₹50</option>
+                  <option value="Choco Lava – ₹60">Choco Lava – ₹60</option>
+                </optgroup>
+                <optgroup label="Desserts">
+                  <option value="Pannacotta – ₹50">Pannacotta – ₹50</option>
+                  <option value="Tender Pannacotta Coconut – ₹50">Tender Pannacotta Coconut – ₹50</option>
+                </optgroup>
+                <optgroup label="Cookies">
+                  <option value="Coconut Cookies 5pcs – ₹30">Coconut Cookies (5 pcs) – ₹30</option>
+                  <option value="French Macarons 6pcs – ₹70">French Macarons (6 pcs) – ₹70</option>
+                </optgroup>
+                <option value="Custom Cake">Custom Cake (tell us more below)</option>
+              </select>
+              <span class="form-error" id="item-error" role="alert" aria-live="polite"></span>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="date">Pickup / Delivery Date</label>
+                <input type="date" id="date" name="date" autocomplete="off" />
+              </div>
+              <div class="form-group">
+                <label for="qty">Quantity</label>
+                <input type="number" id="qty" name="qty" value="1" min="1" max="50" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="message">Special Instructions</label>
+              <textarea id="message" name="message" rows="3" placeholder="Flavour preferences, custom message on cake, allergies…"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="submit-btn">
+              <span class="btn-text">🎂 Place Order</span>
+              <span class="btn-spinner js-only" aria-hidden="true"></span>
+            </button>
+            <p class="form-note">We'll confirm your order via WhatsApp within a few hours.</p>
+            <div class="form-success" id="form-success" role="alert" aria-live="assertive" hidden>
+              🎉 Order received! We'll WhatsApp you shortly to confirm.
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="logo.jpeg" alt="Happy Krumbs" width="48" height="48" loading="lazy" />
+        <p class="footer-tagline">Every krumb tells a happy story ❤️</p>
+      </div>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#about">About</a>
+        <a href="#contact">Order</a>
+      </nav>
+      <p class="footer-copy">&copy; <span id="year"></span> Happy Krumbs. Made with ❤️ in Chennai.</p>
+    </div>
+  </footer>
+
+  <!-- ===== WHATSAPP FLOATING BUTTON ===== -->
+  <a href="https://wa.me/91XXXXXXXXXX?text=Hi%20Happy%20Krumbs!%20I%20want%20to%20place%20an%20order%20%F0%9F%8E%82"
+     target="_blank" rel="noopener noreferrer"
+     class="whatsapp-fab" id="whatsapp-fab"
+     aria-label="Chat with us on WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+    <span class="fab-label">Order on WhatsApp</span>
+  </a>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
